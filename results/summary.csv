@@ -1,0 +1,21 @@
+stage,metric,value,unit,evidence
+fresh_icarus,exhaustive_pairs,262144,pairs,tb/tb_divider.sv
+fresh_icarus,total_checked,266294,transactions,run.log
+fresh_icarus,mismatches,0,transactions,run.log
+fresh_icarus,nonzero_remainders,141454,transactions,run.log
+fresh_icarus,divide_by_1,66553,transactions,run.log
+fresh_icarus,divide_by_2,66609,transactions,run.log
+fresh_icarus,divide_by_4,66554,transactions,run.log
+fresh_icarus,divide_by_8,66578,transactions,run.log
+historical_dc,clock_period,10,ns,DC/reports/qor.rpt
+derived,target_frequency,100,MHz,1000 / period_ns
+historical_dc,leaf_cells,57,cells,DC/reports/qor.rpt
+historical_dc,sequential_cells,34,cells,DC/reports/qor.rpt
+historical_dc,cell_area,318.696583,library_area_units,DC/reports/area.rpt
+historical_dc,setup_slack,6.72,ns,DC/reports/timing_setup.rpt
+historical_dc,hold_slack,0.61,ns,DC/reports/timing_hold.rpt
+historical_icc2,netlist_cell_area,433.57,library_area_units,ICCII/reports/qor_final.rpt
+historical_icc2,setup_slack,7.72,ns,ICCII/reports/timing_final_setup.rpt
+historical_icc2,hold_slack,0.01,ns,ICCII/reports/timing_final_hold.rpt
+historical_icc2,route_violations,0,count,ICCII/reports/check_routes.rpt
+historical_icc2,open_nets,0,count,ICCII/reports/check_routes.rpt
